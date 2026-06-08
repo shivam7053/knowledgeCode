@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+pandas
+openpyxl
+motor
+python-dotenv
+pdfminer.six
+python-docx
+# transformers
+# torch
+# sentencepiece
